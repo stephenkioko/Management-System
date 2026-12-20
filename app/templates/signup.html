@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>first</title>
+</head>
+<body>
+<h1> Sign Up Form</h1>
+
+<form method="POST" action="{{url_for('signup')}}">
+<label for="username">Username</label>
+<input type="text" name="username" required><br><br>
+
+<label for="email">Email</label>
+<input type="text" name="email" required><br><br>
+
+<label for="password">Password</label>
+<input type="password" name="password" required><br><br>
+
+<select name="role">
+    <option value="user">Normal User</option>
+    <option value="admin">Admin</option>
+</select>
+<br>
+<button type="submit">Sign Up</button>
+    </form>
+<a href="{{url_for('login')}}">Login</a>
+</body>
+</html>
